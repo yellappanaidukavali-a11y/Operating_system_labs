@@ -1,0 +1,82 @@
+1. `cd os_practicals\` — Change to the `os_practicals` directory.
+2. `mkdir session3\` — Create a directory named `session3`.
+3. `cd session3\` — Change to the `session3` directory.
+4. `echo"welcome to operating system lab">file1.txt\` — Write text to `file1.txt` (syntax has no space after `echo`).
+5. `echo "welcome to operating system lab">file1.txt\` — Write text to `file1.txt`, overwriting its contents.
+6. `cd os_practicals\` — Change to the `os_practicals` directory.
+7. `cd session3\` — Change to the `session3` directory.
+8. `echo "welcome to operating system lab">file1.txt\` — Write text to `file1.txt`, overwriting its contents.
+9. `echo -e "welcome to Linux\nOperating Systems Lab\nLearning Linux Commands">file1.txt\` — Write three lines to `file1.txt`.
+10. `echo -e "Mango\nApple\nOrange\nBanana\nApple">fruits.txt\` — Create `fruits.txt` with a list of fruits.
+11. `clear` — Clear the terminal screen.
+12. `cd ..` — Move to the parent directory.
+13. `rmdir session3` — Remove an empty `session3` directory.
+14. `rm -r session3` — Recursively remove the `session3` directory and its contents.
+15. `clear` — Clear the terminal screen.
+16. `ls -l` — List files in long format.
+17. `cleaer` — Typo; not a valid command.
+18. `clear` — Clear the terminal screen.
+19. `cd os_practicals` — Change to the `os_practicals` directory.
+20. `ls-l` — Typo; should be `ls -l`.
+21. `ls -l` — List files in long format.
+22. `clear` — Clear the terminal screen.
+23. `cd ..` — Move to the parent directory.
+24. `ckear` — Typo; not a valid command.
+25. `clear` — Clear the terminal screen.
+26. `cd os_practicals` — Change to the `os_practicals` directory.
+27. `mkdir session3` — Create the `session3` directory.
+28. `cd session3` — Change to the `session3` directory.
+29. `echo "Welcome to operating system lab">file1.txt` — Create or overwrite `file1.txt` with text.
+30. `ls -l file1.txt` — Display detailed information about `file1.txt`.
+31. `chmod 644 file1.txt` — Set read/write permission for owner and read-only permission for group and others.
+32. `chmod u+x file1.txt` — Add execute permission for the owner.
+33. `ls -l file1.txt` — Display the file permissions and details.
+34. `chmod g+w file1.txt` — Add write permission for the group.
+35. `ls -l file1.txt` — Display the file permissions and details.
+36. `chmod o-r file1.txt` — Remove read permission for others.
+37. `ls -l file1.txt` — Display the file permissions and details.
+38. `chmod 755 file1.txt` — Set full permissions for owner and read/execute permissions for group and others.
+39. `ls -l file1.txt` — Display the file permissions and details.
+40. `chmod 644 file1.txt` — Set permissions to owner read/write and group/others read-only.
+41. `chmod 600 file1.txt` — Give the owner read/write permissions only.
+42. `ls -l file1.txt` — Display the file permissions and details.
+43. `chmod 200 file1.txt` — Give the owner write permission only.
+44. `cat file1.txt` — Display the contents of `file1.txt`.
+45. `ls -l` — List files in long format.
+46. `chmod 777 file1.txt` — Give read, write, and execute permissions to everyone.
+47. `ls -l` — List files in long format.
+48. `cat file1.txt` — Display the contents of `file1.txt`.
+49. `chmod u+r file1.txt` — Add read permission for the owner.
+50. `cat file1.txt` — Display the contents of `file1.txt`.
+51. `chmod 444 file1.txt` — Give read-only permission to everyone.
+52. `echo "New Line" >> file1.txt` — Append `New Line` to the file.
+53. `chmod 777 file1.txt` — Give all permissions to everyone.
+54. `echo "New Line" >> file1.txt` — Append another line to the file.
+55. `chmod u+w file1.txt` — Add write permission for the owner.
+56. `echo "New Line" >> file1.txt` — Append another line to the file.
+57. `cat file1.txt` — Display the complete file contents.
+58. `echo -e '#!/bin/bash\necho "Welcome to OS Lab"' > hello.sh` — Create a Bash script named `hello.sh`.
+59. `chmod 644 hello.sh` — Set standard read/write permissions for the owner and read-only for others.
+60. `./hello.sh` — Attempt to execute the script directly; it lacks execute permission.
+61. `chmod 777 hello.sh` — Give all permissions to everyone.
+62. `./hello.sh` — Execute the Bash script.
+63. `chmod u+x hello.sh` — Add execute permission for the owner.
+64. `./hello.sh` — Execute the Bash script.
+65. `whoami` — Display the current username.
+66. `id` — Display the current user and group identity information.
+67. `ls -l file1.txt` — Display detailed information about `file1.txt`.
+68. `sudo chown root:root file1.txt` — Change the file owner and group to `root` (requires suitable privileges).
+69. `ls -l file1.txt` — Verify the file ownership and permissions.
+70. `umask` — Display the current file-creation permission mask.
+71. `umask` — Display the current file-creation permission mask.
+72. `original_umask=$(umask)` — Save the current umask in a shell variable.
+73. `umask 022` — Set the umask to `022`.
+74. `touch sample1.txt` — Create an empty `sample1.txt` file or update its timestamp.
+75. `mkdir Folder1` — Create a directory named `Folder1`.
+76. `ls -ld sample1.txt Folder1` — Display details for the file and directory themselves.
+77. `umask 077` — Set the umask to `077` for private default permissions.
+78. `touch sample2.txt` — Create an empty `sample2.txt` file or update its timestamp.
+79. `mkdir Folder2` — Create a directory named `Folder2`.
+80. `ls -ld sample2.txt Folder2` — Display details for the file and directory themselves.
+81. `umask "$original_umask"` — Restore the previously saved umask.
+82. `history` — Display the shell command history.

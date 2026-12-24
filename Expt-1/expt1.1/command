@@ -1,0 +1,33 @@
+COMMANDS:
+1. pwd— Display the current working directory.
+2. ls— List the contents of the current directory.
+3. mkdir os_practicals — Create a directory named `os_practicals`.
+4. cd os_practicals — Change to the `os_practicals` directory.
+5. ls — List the contents of the current directory.
+6. mkdir session1 — Create a directory named `session1`.
+7. cd session1 — Change to the `session1` directory.
+8. `pwd` — Display the current working directory.
+9. `man ls` — Display the manual page for the `ls` command.
+10. `touch file1.txt` — Create an empty `file1.txt` file.
+11. `touch file2.txt` — Create an empty `file2.txt` file.
+12. `ls` — List the files in the current directory.
+13. `echo "Welcome to linux lab" > file1.txt` — Write the welcome message to `file1.txt`.
+14. `cat file1.txt` — Display the contents of `file1.txt`.
+15. `cp file1.txt file2.txt` — Copy `file1.txt` to `file2.txt`.
+16. `cat file2.txt` — Display the contents of `file2.txt`.
+17. `rm file2.txt` — Delete `file2.txt`.
+18. `ls` — List the remaining files.
+19. `mv file1.txt naidu.txt` — Rename `file1.txt` to `naidu.txt`.
+20. `ls` — List the files in the current directory.
+21. `mkdir naidu` — Create a directory named `naidu`.
+22. `mv naidu.txt naidu` — Move `venkat.txt` into the `naidu` directory.
+23. `ls` — List the files and directories in the current directory.
+24. `cd naidu` — Change to the `naidu` directory.
+25. `ls` — List the contents of the `naidu` directory.
+26. `mv naidu.txt file1.txt` — Rename `naidu.txt` to `file1.txt`.
+27. `cat > file1.txt` — Enter text interactively and save it to `file1.txt`, overwriting the file.
+28. `cat file1.txt` — Display the contents of `file1.txt`.
+29. `head -n 3 file1.txt` — Display the first three lines of `file1.txt`.
+30. `tail -n 3 file1.txt` — Display the last three lines of `file1.txt`.
+31. `more file1.txt` — View `file1.txt` one screen at a time.
+32. `more -3 file1.txt` — View `file1.txt` three lines at a time.

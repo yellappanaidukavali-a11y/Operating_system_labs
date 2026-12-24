@@ -1,0 +1,41 @@
+1. `mkdir -p os_practicals/session2` — Create the directory path, including missing parent directories.
+2. `cd os_practicals/session2` — Change to the `session2` directory.
+3. `date` — Display the current date and time.
+4. `cal` — Display the calendar.
+5. `who` — Display users currently logged in.
+6. `whoami` — Display the current username.
+7. `echo "Welcome to Operating Systems Lab"` — Print a welcome message.
+8. `clear` — Clear the terminal screen.
+9. `history` — Display previously executed commands.
+10. `echo -e "Welcome to Linux\nOperating Systems Lab\nLearning Linux commands" > file1.txt` — Create `file1.txt` with three lines of text.
+11. `echo -e "Mango\nApple\nOrange\nBanana\nApple" > fruits.txt` — Create `fruits.txt` with fruit names.
+12. `echo -e "Ravi CSM\npriya CSE\nRahul CSE\nAnjali ECE\nKiran AIML" > students.txt` — Create `students.txt` with student names and departments.
+13. `wc file1.txt` — Display the line, word, and byte counts of `file1.txt`.
+14. `wc -l file1.txt` — Display the number of lines in `file1.txt`.
+15. `wc -l file1.txt` — Display the number of lines in `file1.txt`.
+16. `wc -w file1.txt` — Display the number of words in `file1.txt`.
+17. `wc -c file1.txt` — Display the number of bytes in `file1.txt`.
+18. `sort fruits.txt` — Sort fruit names in ascending order.
+19. `sort -r fruits.txt` — Sort fruit names in reverse order.
+20. `sort -u fruits.txt` — Sort fruit names and remove duplicates.
+21. `grep -n "CSE" students.txt` — Display lines containing `CSE` with line numbers.
+22. `grep -c "CSE" students.txt` — Count lines containing `CSE`.
+23. `grep -v "CSE" students.txt` — Display lines that do not contain `CSE`.
+24. `find . -name "*.txt"` — Find all `.txt` files below the current directory.
+25. `find . -type f` — Find all regular files below the current directory.
+26. `find . -type d` — Find all directories below the current directory.
+27. `date > output.txt` — Write the current date and time to `output.txt`.
+28. `whoami >> output.txt` — Append the current username to `output.txt`.
+29. `pwd >> output.txt` — Append the current directory path to `output.txt`.
+30. `cat output.txt` — Display the contents of `output.txt`.
+31. `ls | wc -l` — Count the entries listed in the current directory.
+32. `cat fruits.txt | sort` — Display fruit names in sorted order using a pipe.
+33. `cat students.txt | grep "CSE"` — Display student records containing `CSE`.
+34. `grep "CSE" students.txt | wc -l` — Count student records containing `CSE`.
+35. `cat fruits.txt | sort -u | head -n 3` — Display the first three unique fruits in sorted order.
+36. `cat fruits.txt | sort -u | head -n 3` — Display the first three unique fruits in sorted order.
+37. `cat students.txt | grep "CSE" > cse_students.txt` — Save CSE student records to `cse_students.txt`.
+38. `cat cse_students.txt` — Display the CSE student records.
+39. `cat students.txt | grep "AIML" >> cse_students.txt` — Append the AIML student record to `cse_students.txt`.
+40. `cat students.txt | grep "AIML" >> cse_students.txt` — Append the AIML student record to `cse_students.txt`.
+41. `cat cse_students.txt` — Display the combined CSE and AIML student records.

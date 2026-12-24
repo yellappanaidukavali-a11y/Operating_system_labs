@@ -1,0 +1,55 @@
+1. `cd os_practicals` — Change to the `os_practicals` directory.
+2. `mkdir session4` — Create a directory named `session4`.
+3. `cd session4` — Change to the `session4` directory.
+4. `pwd` — Display the current working directory.
+5. `ps` — Display processes associated with the current shell.
+6. `ps -e` — Display all running processes.
+7. `ps -ef` — Display all processes in full-format listing.
+8. `ps aux` — Display processes for all users with detailed resource information.
+9. `top` — Display a real-time view of running processes and system resource usage.
+10. `sleep 300 &` — Run a 300-second sleep command in the background.
+11. `ps` — Display processes associated with the current shell, including the background job.
+12. `kill 10706` — Send the default termination signal to process ID 10706; verify the PID before using this command.
+13. `sleep 300` — Pause the current shell for 300 seconds.
+14. `sleep 300` — Pause the current shell for another 300 seconds.
+15. `jobs` — Display active jobs started by the current shell.
+16. `bg %1` — Resume job 1 in the background.
+17. `jobs` — Display the current shell jobs and their statuses.
+18. `fg %1` — Bring job 1 to the foreground.
+19. `mkdir Source` — Create a directory named `Source`.
+20. `touch Source/file1.txt` — Create an empty `file1.txt` inside `Source`.
+21. `touch Source/file2.txt` — Create an empty `file2.txt` inside `Source`.
+22. `touch Source/file3.txt` — Create an empty `file3.txt` inside `Source`.
+23. `touch Source/file4.csv` — Create an empty `file4.csv` inside `Source`.
+24. `ls Source` — List the contents of the `Source` directory.
+25. `code file_management.sh` — Open or create `file_management.sh` in Visual Studio Code; `code` must be installed and on the PATH.
+26. `chmod +x file_management.sh` — Add execute permission for the script owner, group, and others according to the current permissions.
+27. `./file_management.sh` — Execute the file-management shell script from the current directory.
+28. `ls Backup` — List the contents of the `Backup` directory, if the script created it.
+
+FILEMANAGEMENT.SH CODE
+#!/bin/bash
+
+source="Source"
+backup="Backup"
+count=0
+
+if [ ! -d "$backup" ]
+then
+    mkdir "$backup"
+    echo "Backup directory created"
+fi
+
+for file in "$source"/*.txt
+do
+    if [ -f "$file" ]
+    then
+        if cp "$file" "$backup/"
+        then
+            echo "Copied: $file"
+            count=$((count+1))
+        fi
+    fi
+done
+
+echo "Total files copied: $count"
